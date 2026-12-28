@@ -19,7 +19,7 @@
 &nbsp;
 
 ### 小组开源项目仓库 https://github.com/MSA-LMC
-Multimodal, Spatial & Affective (MSA) Intelligence — From Humans to Robots @ Laboratory of Multimedia Computing (LMC), HFUT
+Multimodal, Spatial & Affective Intelligence (MSA) — From Humans to Robots @ Laboratory of Multimedia Computing (LMC), HFUT
 &nbsp;
 
 ### Update
