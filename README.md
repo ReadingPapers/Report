@@ -5,7 +5,6 @@
 
 &nbsp;
 
-&nbsp;
 
 > 💡Tips：为了更好的维护这个仓库，在这里设置一些简单的规则，大家有建议可以及时提
 > 
@@ -23,7 +22,7 @@ Multimodal, Spatial & Affective (MSA) Intelligence Research — From Humans to R
 
 &nbsp;
 
-&nbsp;
+
 
 ### Update
 
@@ -45,8 +44,6 @@ Multimodal, Spatial & Affective (MSA) Intelligence Research — From Humans to R
 
 &nbsp;
 
-&nbsp;
-
 
 <div style="text-align: center;"> DDL是第一生产力  </div>
 
@@ -58,7 +55,7 @@ Multimodal, Spatial & Affective (MSA) Intelligence Research — From Humans to R
 ***
 &nbsp;
 
-&nbsp;
+
 
 ### 项目文件目录
 
@@ -99,5 +96,4 @@ ReadingPapers
 
 ```
 
-&nbsp;
 &nbsp;
